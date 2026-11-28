@@ -35,7 +35,6 @@ Motivated and detail-oriented learner with a strong interest in software develop
 
 ---
 
-## 📊 GitHub Analytics
 
 
 ## 📊 GitHub Analytics
