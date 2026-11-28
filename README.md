@@ -37,8 +37,16 @@ Motivated and detail-oriented learner with a strong interest in software develop
 
 ## 📊 GitHub Analytics
 
+
+## 📊 GitHub Analytics
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Nashitha&show_icons=true&theme=default" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Nashitha&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nashitha&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Nashitha&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
